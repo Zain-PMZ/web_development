@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APU Health & Wellness Hub - FAQs</title>
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+    <header>
+        <h1>APU Health & Wellness Hub</h1>
+        <p>Promoting healthy lifestyles for APU students</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="initiatives.html">Initiatives</a></li>
+            <li><a href="fitness.html">Fitness</a></li>
+            <li><a href="mental.html">Mental Wellness</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="support.html">Support Groups</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="faqs.html" class="active">FAQs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="code-gallery.html">Code Gallery</a></li>
+            <li><a href="tech-bytes.html">Tech Bytes</a></li>
+            <li><a href="join-us.html">Join Us</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="wellness-tools.html">Wellness Tools</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <main>
+            <section>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our wellness programs and services.</p>
+                
+                <div style="margin-top: 20px;">
+                    <div style="border: 1px solid #ddd; margin-bottom: 10px; border-radius: 5px;">
+                        <div style="padding: 15px; background-color: #f5f5f5; cursor: pointer;">
+                            <strong>How much do wellness programs cost?</strong>
+                        </div>
+                        <div style="padding: 15px; display: none;">
+                            <p>All of our core wellness programs are completely free for APU students! Some specialized workshops or events may have a small fee to cover materials.</p>
+                        </div>
+                    </div>
+                    
+                    <div style="border: 1px solid #ddd; margin-bottom: 10px; border-radius: 5px;">
+                        <div style="padding: 15px; background-color: #f5f5f5; cursor: pointer;">
+                            <strong>Do I need experience to join fitness classes?</strong>
+                        </div>
+                        <div style="padding: 15px; display: none;">
+                            <p>No experience is necessary! Our classes are designed for all fitness levels. Just bring comfortable clothing and a water bottle!</p>
+                        </div>
+                    </div>
+                    
+                    <div style="border: 1px solid #ddd; margin-bottom: 10px; border-radius: 5px;">
+                        <div style="padding: 15px; background-color: #f5f5f5; cursor: pointer;">
+                            <strong>Are counseling sessions confidential?</strong>
+                        </div>
+                        <div style="padding: 15px; display: none;">
+                            <p>Yes, absolutely. All counseling sessions are completely confidential. We don't share information with faculty or family without your explicit consent.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 APU Health & Wellness Hub. All rights reserved.</p>
+    </footer>
+    <script>
+        // FAQ functionality
+        document.querySelectorAll('#faqs div > div:first-child').forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                if (answer.style.display === 'none' || answer.style.display === '') {
+                    answer.style.display = 'block';
+                } else {
+                    answer.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
